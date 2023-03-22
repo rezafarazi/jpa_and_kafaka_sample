@@ -16,13 +16,13 @@ public class DemoApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(DemoApplication.class, args);
 	}
-
-
-	@Bean
-	public CommandLineRunner run(UserRepository up){
-		return (args -> {
-			up.save(new users("ss","qq","bbb"));
-		});
-	}
+//
+//
+//	@Bean
+//	public CommandLineRunner run(UserRepository up){
+//		return (args -> {
+//			up.save(new users("ss","qq","bbb"));
+//		});
+//	}
 
 }
